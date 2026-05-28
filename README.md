@@ -43,7 +43,7 @@ pip install pandas matplotlib
 
 3. Ejecutar el script desde la raíz del proyecto:
 ```bash
-python scripts/analisis_ventas.py
+python scripts/analisis_datos.py
 ```
 
 Los resultados se guardan en el directorio `/resultados`.
